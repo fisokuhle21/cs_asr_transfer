@@ -1,0 +1,10 @@
+numpy
+pandas
+torch
+transformers
+datasets
+jiwer
+librosa
+soundfile
+scikit-learn
+peft

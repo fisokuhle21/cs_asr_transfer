@@ -1,0 +1,170 @@
+{
+  "train": {
+    "rows": 154187,
+    "unique_clients": 154161,
+    "sentence_domain_counts": {
+      "broadband": 119091,
+      "news": 17561,
+      "sopies": 11637,
+      "drama": 5898
+    },
+    "language_counts": {
+      "st": 53395,
+      "zu": 44263,
+      "xh": 43141,
+      "zu-en": 3325,
+      "st-en": 2513,
+      "en": 2474,
+      "xh-en": 2409,
+      "en-zu": 803,
+      "en-st": 649,
+      "en-xh": 625,
+      "xh-afr-eng": 360,
+      "xh-af": 102,
+      "st-afr-eng": 27,
+      "st-af": 25,
+      "st-unk": 14,
+      "xh-zu": 8,
+      "st-eng-unk": 8,
+      "zu-afr-eng": 5,
+      "zu-unk": 5,
+      "zu-eng-unk": 4,
+      "zu-af": 4,
+      "zu-xh": 3,
+      "zu-ven": 3,
+      "xh-eng-zul": 3,
+      "zu-tsw": 2,
+      "zu-eng-ven": 2,
+      "st-afr-eng-unk": 2,
+      "zu-swat": 1,
+      "zu-tswa": 1,
+      "zu-st": 1,
+      "zu-ped": 1,
+      "zu-eng-xho": 1,
+      "xh-sho": 1,
+      "st-eng-zu": 1,
+      "st-af-eng": 1,
+      "st-afr-unk": 1,
+      "st-zu": 1,
+      "st-eng-zul": 1,
+      "xh-afr-eng-ng": 1,
+      "xh-afr-eng-heb": 1
+    },
+    "code_switched_counts": {
+      "False": 143273,
+      "True": 10914
+    },
+    "source_counts": {
+      "nchlt_sot": 46031,
+      "nchlt_xho": 37321,
+      "nchlt_zul": 35739,
+      "sot_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 8283,
+      "zul_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 8060,
+      "xho_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 7116,
+      "balanced_engzul": 5517,
+      "balanced_engsot": 3271,
+      "balanced_engxho": 2849
+    }
+  },
+  "dev": {
+    "rows": 19275,
+    "unique_clients": 19275,
+    "sentence_domain_counts": {
+      "broadband": 14886,
+      "news": 2196,
+      "sopies": 1456,
+      "drama": 737
+    },
+    "language_counts": {
+      "st": 6674,
+      "zu": 5533,
+      "xh": 5393,
+      "zu-en": 415,
+      "st-en": 314,
+      "en": 310,
+      "xh-en": 301,
+      "en-zu": 101,
+      "en-st": 81,
+      "en-xh": 78,
+      "xh-afr-eng": 46,
+      "xh-af": 13,
+      "st-afr-eng": 3,
+      "st-af": 3,
+      "st-unk": 2,
+      "zu-eng-unk": 1,
+      "zu-afr-eng": 1,
+      "zu-xh": 1,
+      "zu-ven": 1,
+      "zu-unk": 1,
+      "zu-af": 1,
+      "xh-zu": 1,
+      "st-eng-unk": 1
+    },
+    "code_switched_counts": {
+      "False": 17910,
+      "True": 1365
+    },
+    "source_counts": {
+      "nchlt_sot": 5754,
+      "nchlt_xho": 4665,
+      "nchlt_zul": 4467,
+      "sot_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 1034,
+      "zul_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 1009,
+      "xho_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 890,
+      "balanced_engzul": 691,
+      "balanced_engsot": 409,
+      "balanced_engxho": 356
+    }
+  },
+  "test": {
+    "rows": 19263,
+    "unique_clients": 19263,
+    "sentence_domain_counts": {
+      "broadband": 14886,
+      "news": 2189,
+      "sopies": 1452,
+      "drama": 736
+    },
+    "language_counts": {
+      "st": 6674,
+      "zu": 5532,
+      "xh": 5393,
+      "zu-en": 416,
+      "st-en": 314,
+      "en": 308,
+      "xh-en": 301,
+      "en-zu": 100,
+      "en-st": 81,
+      "en-xh": 78,
+      "xh-afr-eng": 44,
+      "xh-af": 12,
+      "st-afr-eng": 3,
+      "st-af": 3,
+      "st-unk": 2,
+      "xh-zu": 1,
+      "st-eng-unk": 1
+    },
+    "code_switched_counts": {
+      "False": 17907,
+      "True": 1356
+    },
+    "source_counts": {
+      "nchlt_sot": 5754,
+      "nchlt_xho": 4665,
+      "nchlt_zul": 4467,
+      "sot_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 1034,
+      "zul_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 1004,
+      "xho_SABC_CSIR_speech_corpus_SAMA_manual_data_sets_Dec_2023": 887,
+      "balanced_engzul": 688,
+      "balanced_engsot": 408,
+      "balanced_engxho": 356
+    }
+  },
+  "input_manifest": "/home/sagemaker-user/wits_asr/code/manifests/zu_st_xh_compiled_dataset.tsv",
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "dev": 0.1,
+    "test": 0.1
+  }
+}

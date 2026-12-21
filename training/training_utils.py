@@ -8,7 +8,7 @@ from typing import Any, Iterable
 import torch
 from datasets import Dataset, load_dataset
 
-from benchmark_utils import read_manifest
+from benchmark.benchmark_utils import read_manifest
 
 UNK_TOKEN = "[UNK]"
 PAD_TOKEN = "[PAD]"

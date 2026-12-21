@@ -2,6 +2,5 @@
 .venv
 __pycache__
 .ipynb_checkpoints
-manifests
 notebooks
 runs

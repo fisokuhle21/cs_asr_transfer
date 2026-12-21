@@ -160,7 +160,7 @@
       "balanced_engxho": 356
     }
   },
-  "input_manifest": "/home/sagemaker-user/wits_asr/code/manifests/zu_st_xh_compiled_dataset.tsv",
+  "input_manifest": "/manifests/zu_st_xh_compiled_dataset.tsv",
   "seed": 42,
   "ratios": {
     "train": 0.8,
